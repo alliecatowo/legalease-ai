@@ -5,6 +5,9 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/alliecatowo/legalease-ai/actions/workflows/ci.yml">
+    <img src="https://github.com/alliecatowo/legalease-ai/actions/workflows/ci.yml/badge.svg" alt="CI"/>
+  </a>
   <a href="https://github.com/alliecatowo/legalease-ai/blob/main/LICENSE">
     <img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="License"/>
   </a>
@@ -366,7 +369,7 @@ The following features are stubbed or partially implemented and tracked for upco
 
 ## Contributing
 
-Open issues or pull requests are welcome. For larger changes, start a discussion in the issue tracker.
+Open issues or pull requests are welcome. For larger changes, start a discussion in the issue tracker. See [CONTRIBUTING.md](CONTRIBUTING.md) for setup and checks.
 
 ---
 
