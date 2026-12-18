@@ -176,8 +176,8 @@ export const searchDocumentsFlow = ai.defineFlow(
 
     // Search Qdrant
     const searchStart = Date.now()
-    const searchResult = await client.search(COLLECTION_NAME, {
-      vector: queryEmbedding,
+    const { points: searchResult } = await client.query(COLLECTION_NAME, {
+      query: queryEmbedding,
       limit,
       score_threshold: scoreThreshold,
       // Always scoped to points owned by the caller or shared via their teams

@@ -22,11 +22,12 @@ export class FakeQdrant {
   async getCollection() { return {} }
   async createCollection() {}
   async upsert(_c: string, { points }: { points: any[] }) { this.points.push(...points) }
-  async search(_c: string, { filter, limit }: { filter?: Cond; limit: number }) {
-    return this.points
+  async query(_c: string, { filter, limit }: { filter?: Cond; limit: number }) {
+    const points = this.points
       .filter(p => matches(p.payload, filter))
       .slice(0, limit)
       .map(p => ({ id: p.id, score: 0.99, payload: p.payload }))
+    return { points }
   }
   async delete(_c: string, { filter }: { filter: Cond }) {
     this.points = this.points.filter(p => !matches(p.payload, filter))

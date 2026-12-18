@@ -152,7 +152,7 @@ export function getEmbedder() {
   switch (provider) {
     case 'google':
       // Google AI supports dynamic embedder creation
-      return googleAI.embedder(modelId)
+      return googleAI.embedder(modelId as `gemini-embedding-${string}`)
 
     case 'openai':
       // OpenAI uses predefined embedder references
