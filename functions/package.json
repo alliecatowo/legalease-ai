@@ -39,8 +39,6 @@
   "overrides": {
     "@fastify/busboy": "^3.2.2",
     "@grpc/grpc-js": "^1.14.5",
-    "@opentelemetry/auto-instrumentations-node": "^0.75.0",
-    "@opentelemetry/sdk-node": "^0.217.0",
     "@opentelemetry/propagator-jaeger": "^2.9.0",
     "brace-expansion@2": "^2.1.7",
     "fast-uri": "^3.1.8",
